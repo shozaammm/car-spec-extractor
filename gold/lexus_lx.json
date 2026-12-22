@@ -1,0 +1,16 @@
+{
+ "car": "Lexus LX",
+ "source": "https://www.autocarindia.com/cars/lexus/lx",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 281.4,
+ "power_hp": 304.0,
+ "torque_nm": 700.0,
+ "engine_cc": 3346,
+ "seats": 5,
+ "airbags": 10,
+ "fuel": [
+  "Diesel"
+ ],
+ "gearbox": "Torque Converter"
+}

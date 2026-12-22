@@ -1,0 +1,15 @@
+{
+ "car": "Ferrari 12Cilindri",
+ "source": "https://www.autocarindia.com/cars/ferrari/12cilindri",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "power_hp": 830.0,
+ "torque_nm": 678.0,
+ "engine_cc": 6496,
+ "seats": 2,
+ "airbags": 6,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "DCT"
+}

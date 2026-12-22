@@ -1,0 +1,19 @@
+{
+ "car": "Škoda Octavia",
+ "source": "https://www.autocarindia.com/cars/skoda/octavia-rs",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 56.69,
+ "price_high_lakh": 56.69,
+ "power_hp": 265.0,
+ "torque_nm": 370.0,
+ "engine_cc": 1984,
+ "seats": 5,
+ "airbags": 10,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "DCT",
+ "boot_litres": 600,
+ "length_mm": 4709
+}

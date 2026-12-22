@@ -1,0 +1,14 @@
+{
+ "car": "Rolls-Royce Spectre",
+ "source": "https://www.autocarindia.com/cars/rolls-royce/spectre",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 762.0,
+ "price_high_lakh": 950.0,
+ "power_hp": 659.0,
+ "torque_nm": 1075.0,
+ "seats": 4,
+ "airbags": 8,
+ "boot_litres": 380,
+ "length_mm": 5475
+}

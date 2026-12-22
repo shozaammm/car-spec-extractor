@@ -1,0 +1,17 @@
+{
+ "car": "Volvo XC90",
+ "source": "https://www.autocarindia.com/cars/volvo/xc90",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 98.8,
+ "price_high_lakh": 98.8,
+ "power_hp": 250.0,
+ "torque_nm": 360.0,
+ "engine_cc": 1969,
+ "seats": 7,
+ "airbags": 7,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

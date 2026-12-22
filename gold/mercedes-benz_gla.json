@@ -1,0 +1,18 @@
+{
+ "car": "Mercedes-Benz GLA",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/gla",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 51.8,
+ "price_high_lakh": 55.0,
+ "power_hp": 190.0,
+ "torque_nm": 400.0,
+ "engine_cc": 1950,
+ "seats": 5,
+ "airbags": 7,
+ "fuel": [
+  "Petrol",
+  "Diesel"
+ ],
+ "gearbox": "DCT"
+}

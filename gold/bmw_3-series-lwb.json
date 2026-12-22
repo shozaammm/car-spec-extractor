@@ -1,0 +1,18 @@
+{
+ "car": "BMW 3 Series (G20)",
+ "source": "https://www.autocarindia.com/cars/bmw/3-series-lwb",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 62.7,
+ "price_high_lakh": 64.2,
+ "power_hp": 190.0,
+ "torque_nm": 400.0,
+ "engine_cc": 1998,
+ "seats": 5,
+ "airbags": 6,
+ "fuel": [
+  "Diesel",
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

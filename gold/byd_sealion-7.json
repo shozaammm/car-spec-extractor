@@ -1,0 +1,13 @@
+{
+ "car": "BYD Sealion 7",
+ "source": "https://www.autocarindia.com/cars/byd/sealion-7",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 41.9,
+ "price_high_lakh": 55.9,
+ "power_hp": 530.0,
+ "torque_nm": 690.0,
+ "seats": 5,
+ "airbags": 8,
+ "boot_litres": 500
+}

@@ -1,0 +1,17 @@
+{
+ "car": "Audi A4",
+ "source": "https://www.autocarindia.com/cars/audi/a4",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 46.88,
+ "price_high_lakh": 55.83,
+ "power_hp": 204.0,
+ "torque_nm": 320.0,
+ "engine_cc": 1984,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "DCT"
+}

@@ -1,0 +1,17 @@
+{
+ "car": "Mercedes-Benz GLS",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/gls",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_high_lakh": 275.0,
+ "power_hp": 557.0,
+ "torque_nm": 770.0,
+ "engine_cc": 3982,
+ "seats": 7,
+ "airbags": 9,
+ "fuel": [
+  "Diesel",
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

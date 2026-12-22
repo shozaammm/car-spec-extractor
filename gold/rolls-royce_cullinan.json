@@ -1,0 +1,15 @@
+{
+ "car": "Rolls-Royce Cullinan",
+ "source": "https://www.autocarindia.com/cars/rolls-royce/cullinan",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "power_hp": 600.0,
+ "torque_nm": 900.0,
+ "engine_cc": 6749,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

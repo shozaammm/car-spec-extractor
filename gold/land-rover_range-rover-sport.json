@@ -1,0 +1,17 @@
+{
+ "car": "Range Rover Sport",
+ "source": "https://www.autocarindia.com/cars/land-rover/range-rover-sport",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 143.0,
+ "price_high_lakh": 235.0,
+ "power_hp": 635.0,
+ "torque_nm": 750.0,
+ "engine_cc": 4395,
+ "seats": 5,
+ "fuel": [
+  "Diesel-Mild Hybrid",
+  "Petrol-Mild Hybrid"
+ ],
+ "gearbox": "AT, Torque Converter"
+}

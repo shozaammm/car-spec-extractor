@@ -1,0 +1,12 @@
+{
+ "car": "Mercedes-Benz EQS",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/eqs",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 130.0,
+ "price_high_lakh": 130.0,
+ "power_hp": 523.0,
+ "torque_nm": 855.0,
+ "seats": 5,
+ "airbags": 9
+}

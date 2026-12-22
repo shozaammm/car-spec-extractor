@@ -1,0 +1,13 @@
+{
+ "car": "Porsche Taycan",
+ "source": "https://www.autocarindia.com/cars/porsche/taycan",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 200.7,
+ "price_high_lakh": 274.27,
+ "power_hp": 884.0,
+ "torque_nm": 890.0,
+ "seats": 4,
+ "airbags": 10,
+ "length_mm": 4963
+}

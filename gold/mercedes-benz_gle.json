@@ -1,0 +1,19 @@
+{
+ "car": "Mercedes-Benz GLE",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/gle",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 100.0,
+ "power_hp": 367.0,
+ "torque_nm": 700.0,
+ "engine_cc": 2999,
+ "seats": 5,
+ "airbags": 7,
+ "fuel": [
+  "Diesel",
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "Torque Converter",
+ "boot_litres": 630,
+ "length_mm": 4926
+}

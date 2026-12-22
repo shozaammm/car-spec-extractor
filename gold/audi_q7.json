@@ -1,0 +1,16 @@
+{
+ "car": "Audi Q7",
+ "source": "https://www.autocarindia.com/cars/audi/q7",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 87.17,
+ "power_hp": 335.0,
+ "torque_nm": 500.0,
+ "engine_cc": 2995,
+ "seats": 7,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

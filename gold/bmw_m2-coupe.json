@@ -1,0 +1,16 @@
+{
+ "car": "BMW M2",
+ "source": "https://www.autocarindia.com/cars/bmw/m2-coupe",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 106.5,
+ "price_high_lakh": 166.0,
+ "power_hp": 530.0,
+ "torque_nm": 650.0,
+ "engine_cc": 2993,
+ "seats": 4,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter, Manual"
+}

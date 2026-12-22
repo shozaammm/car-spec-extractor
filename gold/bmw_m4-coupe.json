@@ -1,0 +1,17 @@
+{
+ "car": "BMW M4",
+ "source": "https://www.autocarindia.com/cars/bmw/m4-coupe",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 162.9,
+ "price_high_lakh": 162.9,
+ "power_hp": 530.0,
+ "torque_nm": 650.0,
+ "engine_cc": 2993,
+ "seats": 4,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

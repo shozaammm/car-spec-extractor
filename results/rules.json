@@ -1,0 +1,2266 @@
+{
+ "summary": {
+  "fields": {
+   "price_low_lakh": {
+    "right": 7,
+    "wrong": 0,
+    "missed": 64,
+    "of": 71
+   },
+   "price_high_lakh": {
+    "right": 7,
+    "wrong": 0,
+    "missed": 57,
+    "of": 64
+   },
+   "power_hp": {
+    "right": 73,
+    "wrong": 0,
+    "missed": 0,
+    "of": 73
+   },
+   "torque_nm": {
+    "right": 72,
+    "wrong": 0,
+    "missed": 0,
+    "of": 72
+   },
+   "engine_cc": {
+    "right": 60,
+    "wrong": 0,
+    "missed": 2,
+    "of": 62
+   },
+   "fuel": {
+    "right": 62,
+    "wrong": 0,
+    "missed": 0,
+    "of": 62
+   },
+   "gearbox": {
+    "right": 61,
+    "wrong": 1,
+    "missed": 0,
+    "of": 62
+   },
+   "seats": {
+    "right": 71,
+    "wrong": 0,
+    "missed": 0,
+    "of": 71
+   },
+   "airbags": {
+    "right": 64,
+    "wrong": 0,
+    "missed": 0,
+    "of": 64
+   },
+   "boot_litres": {
+    "right": 9,
+    "wrong": 1,
+    "missed": 12,
+    "of": 22
+   },
+   "length_mm": {
+    "right": 14,
+    "wrong": 0,
+    "missed": 11,
+    "of": 25
+   }
+  },
+  "accuracy": 0.772,
+  "wrong_rate": 0.003,
+  "checked": 648
+ },
+ "cars": [
+  {
+   "car": "Aston Martin DB12",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 680.0,
+    "torque_nm": 800.0,
+    "engine_cc": 3982,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 4,
+    "airbags": 10,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Aston Martin DBX",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 707.0,
+    "torque_nm": 900.0,
+    "engine_cc": 3982,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Auto",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": 638,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Aston Martin Vantage (2018)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 665.0,
+    "torque_nm": 800.0,
+    "engine_cc": 3982,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 2,
+    "airbags": 4,
+    "boot_litres": null,
+    "length_mm": 4465
+   }
+  },
+  {
+   "car": "Audi A4",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": 46.88,
+    "price_high_lakh": 55.83,
+    "power_hp": 204.0,
+    "torque_nm": 320.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Audi A6",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 245.0,
+    "torque_nm": 370.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": 530,
+    "length_mm": 4939
+   }
+  },
+  {
+   "car": "Audi Q3",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "airbags": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 204.0,
+    "torque_nm": 320.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": null,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Audi Q5",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 249.0,
+    "torque_nm": 370.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Audi Q7",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 335.0,
+    "torque_nm": 500.0,
+    "engine_cc": 2995,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 7,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Audi Q8",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 640.0,
+    "torque_nm": 850.0,
+    "engine_cc": 3996,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Bentley Bentayga",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 550.0,
+    "torque_nm": 770.0,
+    "engine_cc": 3996,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": 5305
+   }
+  },
+  {
+   "car": "BMW 3 Series (G20)",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": 62.7,
+    "price_high_lakh": 64.2,
+    "power_hp": 190.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": 4819
+   }
+  },
+  {
+   "car": "BMW 5 Series (G60)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 258.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": 500,
+    "length_mm": 5175
+   }
+  },
+  {
+   "car": "BMW 7 Series (G70)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 400.0,
+    "torque_nm": 540.0,
+    "engine_cc": 2998,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "AT",
+    "seats": 5,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": 5395
+   }
+  },
+  {
+   "car": "BMW iX",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": 140.0,
+    "price_high_lakh": 140.0,
+    "power_hp": 523.0,
+    "torque_nm": 765.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW M2",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 530.0,
+    "torque_nm": 650.0,
+    "engine_cc": 2993,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter, Manual",
+    "seats": 4,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW M4",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 530.0,
+    "torque_nm": 650.0,
+    "engine_cc": 2993,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 4,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW M5",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 585.0,
+    "torque_nm": 750.0,
+    "engine_cc": 4395,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": 466,
+    "length_mm": 5096
+   }
+  },
+  {
+   "car": "BMW X1 (U11)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "missed",
+    "fuel": "right",
+    "gearbox": "wrong",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "wrong",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 150.0,
+    "torque_nm": 360.0,
+    "engine_cc": null,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "0-100kph claimed (sec)",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": 500,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW X3 (G45)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 197.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Petrol",
+     "Diesel",
+     "Petrol-Mild Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW X5 (G05)",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": 96.9,
+    "price_high_lakh": 113.0,
+    "power_hp": 286.0,
+    "torque_nm": 650.0,
+    "engine_cc": 2998,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW X6",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 530.0,
+    "torque_nm": 4600.0,
+    "engine_cc": 4395,
+    "fuel": [
+     "Petrol-Mild Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW X7",
+   "marks": {
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "missed",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 340.0,
+    "torque_nm": 700.0,
+    "engine_cc": null,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 7,
+    "airbags": 7,
+    "boot_litres": 0,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BMW XM",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": null,
+    "torque_nm": null,
+    "engine_cc": 4395,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": 527,
+    "length_mm": 5110
+   }
+  },
+  {
+   "car": "BYD Seal",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 530.0,
+    "torque_nm": 370.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 9,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "BYD Sealion 7",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 530.0,
+    "torque_nm": 690.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Ferrari 12Cilindri",
+   "marks": {
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 830.0,
+    "torque_nm": 678.0,
+    "engine_cc": 6496,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 2,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Ferrari 296",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 663.0,
+    "torque_nm": 740.0,
+    "engine_cc": 2992,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "DCT",
+    "seats": 2,
+    "airbags": 4,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Ferrari Purosangue",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 725.0,
+    "torque_nm": 716.0,
+    "engine_cc": 6496,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 4,
+    "airbags": 10,
+    "boot_litres": null,
+    "length_mm": 4973
+   }
+  },
+  {
+   "car": "Hyundai Ioniq 5",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 228.5,
+    "torque_nm": 350.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Jeep Grand Cherokee",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 272.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1995,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Jeep Wrangler",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 270.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1995,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Kia EV6",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 325.0,
+    "torque_nm": 605.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Kia EV9",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 384.23,
+    "torque_nm": 700.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 6,
+    "airbags": 10,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Lamborghini Revuelto",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 825.0,
+    "torque_nm": 725.0,
+    "engine_cc": 6499,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "DCT",
+    "seats": 2,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Lamborghini Temerario",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 800.0,
+    "torque_nm": 730.0,
+    "engine_cc": 3995,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "DCT",
+    "seats": 2,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Lamborghini Urus",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 620.0,
+    "torque_nm": 800.0,
+    "engine_cc": 3996,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": 5112
+   }
+  },
+  {
+   "car": "Land Rover Defender (L663)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 635.0,
+    "torque_nm": 750.0,
+    "engine_cc": 5000,
+    "fuel": [
+     "Petrol",
+     "Diesel",
+     "Diesel-Mild Hybrid",
+     "Petrol-Mild Hybrid"
+    ],
+    "gearbox": "Torque Converter, AT",
+    "seats": 8,
+    "airbags": null,
+    "boot_litres": 233,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Land Rover Discovery Sport",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 201.0,
+    "torque_nm": 430.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Diesel",
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 7,
+    "airbags": 7,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Land Rover Discovery",
+   "marks": {
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 350.0,
+    "torque_nm": 700.0,
+    "engine_cc": 2997,
+    "fuel": [
+     "Diesel"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 7,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Range Rover Evoque",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 204.0,
+    "torque_nm": 430.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Diesel-Electric Hybrid",
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Range Rover Sport",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 635.0,
+    "torque_nm": 750.0,
+    "engine_cc": 4395,
+    "fuel": [
+     "Diesel-Mild Hybrid",
+     "Petrol-Mild Hybrid"
+    ],
+    "gearbox": "AT, Torque Converter",
+    "seats": 5,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Range Rover Velar",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 204.0,
+    "torque_nm": 430.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Range Rover (L460)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 615.0,
+    "torque_nm": 750.0,
+    "engine_cc": 4395,
+    "fuel": [
+     "Petrol",
+     "Diesel"
+    ],
+    "gearbox": "Torque Converter, Auto",
+    "seats": 5,
+    "airbags": 9,
+    "boot_litres": null,
+    "length_mm": 5052
+   }
+  },
+  {
+   "car": "Lexus ES",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "airbags": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 189.0,
+    "torque_nm": 237.0,
+    "engine_cc": 2487,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "e-CVT",
+    "seats": null,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": 5145
+   }
+  },
+  {
+   "car": "Lexus LM",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 193.0,
+    "torque_nm": 242.0,
+    "engine_cc": 2487,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "CVT",
+    "seats": 7,
+    "airbags": 10,
+    "boot_litres": null,
+    "length_mm": 5125
+   }
+  },
+  {
+   "car": "Lexus LX",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 304.0,
+    "torque_nm": 700.0,
+    "engine_cc": 3346,
+    "fuel": [
+     "Diesel"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 10,
+    "boot_litres": 960,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Lexus NX",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 190.0,
+    "torque_nm": 239.0,
+    "engine_cc": 2487,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "e-CVT",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Maserati Grecale",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 530.0,
+    "torque_nm": 620.0,
+    "engine_cc": 3000,
+    "fuel": [
+     "Petrol-Mild Hybrid",
+     "Petrol"
+    ],
+    "gearbox": "Torque converter",
+    "seats": 5,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "McLaren Artura",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 585.0,
+    "torque_nm": null,
+    "engine_cc": 2993,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "DCT",
+    "seats": 2,
+    "airbags": 5,
+    "boot_litres": 160,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-AMG GT",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 612.0,
+    "torque_nm": 850.0,
+    "engine_cc": 3982,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 4,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz C-Class (W206)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 476.0,
+    "torque_nm": 545.0,
+    "engine_cc": 1993,
+    "fuel": [
+     "Petrol",
+     "Diesel",
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter, DCT",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz E-Class (W214)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 381.0,
+    "torque_nm": 500.0,
+    "engine_cc": 2999,
+    "fuel": [
+     "Petrol",
+     "Diesel"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz EQS",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 523.0,
+    "torque_nm": 855.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 9,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz G-Class",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 585.0,
+    "torque_nm": 850.0,
+    "engine_cc": 3982,
+    "fuel": [
+     "Petrol",
+     "Diesel"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz GLA",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 190.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1950,
+    "fuel": [
+     "Petrol",
+     "Diesel"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz GLC",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": 77.0,
+    "price_high_lakh": 78.0,
+    "power_hp": 197.0,
+    "torque_nm": 440.0,
+    "engine_cc": 1999,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": 620,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz GLE",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 367.0,
+    "torque_nm": 700.0,
+    "engine_cc": 2999,
+    "fuel": [
+     "Diesel",
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": 630,
+    "length_mm": 4926
+   }
+  },
+  {
+   "car": "Mercedes-Benz GLS",
+   "marks": {
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 557.0,
+    "torque_nm": 770.0,
+    "engine_cc": 3982,
+    "fuel": [
+     "Diesel",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 7,
+    "airbags": 9,
+    "boot_litres": 355,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mercedes-Benz S-Class (W223)",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 612.0,
+    "torque_nm": 830.0,
+    "engine_cc": 5980,
+    "fuel": [
+     "Petrol-Electric Hybrid",
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "MG Cyberster",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 510.0,
+    "torque_nm": 725.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 2,
+    "airbags": 4,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Mini Countryman",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 300.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1998,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Porsche 911 (992)",
+   "marks": {
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 640.0,
+    "torque_nm": 760.0,
+    "engine_cc": 3996,
+    "fuel": [
+     "Petrol",
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "DCT",
+    "seats": 2,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Porsche Cayenne",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": null,
+    "torque_nm": null,
+    "engine_cc": 3993,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Porsche Macan",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 265.0,
+    "torque_nm": 400.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 6,
+    "boot_litres": 488,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Porsche Panamera",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right"
+   },
+   "got": {
+    "price_low_lakh": 179.0,
+    "price_high_lakh": 179.0,
+    "power_hp": null,
+    "torque_nm": null,
+    "engine_cc": 2894,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 4,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Porsche Taycan",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 884.0,
+    "torque_nm": 890.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 4,
+    "airbags": 10,
+    "boot_litres": 407,
+    "length_mm": 4963
+   }
+  },
+  {
+   "car": "Rolls-Royce Cullinan",
+   "marks": {
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 600.0,
+    "torque_nm": 900.0,
+    "engine_cc": 6749,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Rolls-Royce Ghost",
+   "marks": {
+    "price_low_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 600.0,
+    "torque_nm": 900.0,
+    "engine_cc": 6749,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 4,
+    "airbags": 8,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Rolls-Royce Spectre",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 659.0,
+    "torque_nm": 1075.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 4,
+    "airbags": 8,
+    "boot_litres": 380,
+    "length_mm": 5475
+   }
+  },
+  {
+   "car": "\u0160koda Octavia",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "missed",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 265.0,
+    "torque_nm": 370.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 10,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Tesla Model Y",
+   "marks": {
+    "price_low_lakh": "right",
+    "price_high_lakh": "right"
+   },
+   "got": {
+    "price_low_lakh": 50.89,
+    "price_high_lakh": 61.99,
+    "power_hp": null,
+    "torque_nm": null,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 6,
+    "airbags": null,
+    "boot_litres": null,
+    "length_mm": 4790
+   }
+  },
+  {
+   "car": "Toyota Land Cruiser",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 309.0,
+    "torque_nm": 700.0,
+    "engine_cc": 3346,
+    "fuel": [
+     "Diesel"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 10,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Toyota Alphard",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "missed"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 193.0,
+    "torque_nm": 240.0,
+    "engine_cc": 2487,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "CVT",
+    "seats": 7,
+    "airbags": 6,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Volkswagen Golf Mk8",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 265.0,
+    "torque_nm": 370.0,
+    "engine_cc": 1984,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "DCT",
+    "seats": 5,
+    "airbags": 7,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  },
+  {
+   "car": "Volvo EX30",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "seats": "right",
+    "airbags": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 272.0,
+    "torque_nm": 343.0,
+    "engine_cc": null,
+    "fuel": [],
+    "gearbox": null,
+    "seats": 5,
+    "airbags": 9,
+    "boot_litres": 400,
+    "length_mm": 4233
+   }
+  },
+  {
+   "car": "Volvo XC60",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right",
+    "boot_litres": "right",
+    "length_mm": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 250.0,
+    "torque_nm": 360.0,
+    "engine_cc": 1969,
+    "fuel": [
+     "Petrol-Electric Hybrid"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 5,
+    "airbags": 8,
+    "boot_litres": 483,
+    "length_mm": 4708
+   }
+  },
+  {
+   "car": "Volvo XC90",
+   "marks": {
+    "price_low_lakh": "missed",
+    "price_high_lakh": "missed",
+    "power_hp": "right",
+    "torque_nm": "right",
+    "engine_cc": "right",
+    "fuel": "right",
+    "gearbox": "right",
+    "seats": "right",
+    "airbags": "right"
+   },
+   "got": {
+    "price_low_lakh": null,
+    "price_high_lakh": null,
+    "power_hp": 250.0,
+    "torque_nm": 360.0,
+    "engine_cc": 1969,
+    "fuel": [
+     "Petrol"
+    ],
+    "gearbox": "Torque Converter",
+    "seats": 7,
+    "airbags": 7,
+    "boot_litres": null,
+    "length_mm": null
+   }
+  }
+ ]
+}

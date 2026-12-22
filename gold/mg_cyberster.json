@@ -1,0 +1,13 @@
+{
+ "car": "MG Cyberster",
+ "source": "https://www.autocarindia.com/cars/mg/cyberster",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 82.5,
+ "price_high_lakh": 87.49,
+ "power_hp": 510.0,
+ "torque_nm": 725.0,
+ "seats": 2,
+ "airbags": 4,
+ "boot_litres": 249
+}

@@ -1,0 +1,17 @@
+{
+ "car": "Porsche Macan",
+ "source": "https://www.autocarindia.com/cars/porsche/macan",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 91.09,
+ "price_high_lakh": 91.09,
+ "power_hp": 265.0,
+ "torque_nm": 400.0,
+ "engine_cc": 1984,
+ "seats": 5,
+ "airbags": 6,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "DCT"
+}

@@ -1,0 +1,19 @@
+{
+ "car": "BMW M5",
+ "source": "https://www.autocarindia.com/cars/bmw/m5",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 211.5,
+ "price_high_lakh": 211.5,
+ "power_hp": 585.0,
+ "torque_nm": 750.0,
+ "engine_cc": 4395,
+ "seats": 5,
+ "airbags": 7,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "Torque Converter",
+ "boot_litres": 466,
+ "length_mm": 5096
+}

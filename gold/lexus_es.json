@@ -1,0 +1,16 @@
+{
+ "car": "Lexus ES",
+ "source": "https://www.autocarindia.com/cars/lexus/es",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 66.1,
+ "power_hp": 189.0,
+ "torque_nm": 237.0,
+ "engine_cc": 2487,
+ "airbags": 8,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "e-CVT",
+ "length_mm": 5145
+}

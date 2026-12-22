@@ -1,0 +1,17 @@
+{
+ "car": "Toyota Land Cruiser",
+ "source": "https://www.autocarindia.com/cars/toyota/land-cruiser",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 217.75,
+ "price_high_lakh": 224.93,
+ "power_hp": 309.0,
+ "torque_nm": 700.0,
+ "engine_cc": 3346,
+ "seats": 5,
+ "airbags": 10,
+ "fuel": [
+  "Diesel"
+ ],
+ "gearbox": "Torque Converter"
+}

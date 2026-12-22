@@ -1,0 +1,19 @@
+{
+ "car": "Mercedes-Benz C-Class (W206)",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/c-class",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 61.2,
+ "price_high_lakh": 190.91,
+ "power_hp": 476.0,
+ "torque_nm": 545.0,
+ "engine_cc": 1993,
+ "seats": 5,
+ "airbags": 7,
+ "fuel": [
+  "Petrol",
+  "Diesel",
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "Torque Converter, DCT"
+}

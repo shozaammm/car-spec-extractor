@@ -1,0 +1,14 @@
+{
+ "car": "Kia EV6",
+ "source": "https://www.autocarindia.com/cars/kia/ev6",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 65.98,
+ "price_high_lakh": 65.98,
+ "power_hp": 325.0,
+ "torque_nm": 605.0,
+ "seats": 5,
+ "airbags": 8,
+ "boot_litres": 520,
+ "length_mm": 4695
+}

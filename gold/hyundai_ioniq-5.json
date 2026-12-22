@@ -1,0 +1,14 @@
+{
+ "car": "Hyundai Ioniq 5",
+ "source": "https://www.autocarindia.com/cars/hyundai/ioniq-5",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 55.71,
+ "price_high_lakh": 55.71,
+ "power_hp": 228.5,
+ "torque_nm": 350.0,
+ "seats": 5,
+ "airbags": 6,
+ "boot_litres": 527,
+ "length_mm": 4655
+}

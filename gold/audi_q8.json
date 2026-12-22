@@ -1,0 +1,17 @@
+{
+ "car": "Audi Q8",
+ "source": "https://www.autocarindia.com/cars/audi/q8",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 109.66,
+ "price_high_lakh": 232.4,
+ "power_hp": 640.0,
+ "torque_nm": 850.0,
+ "engine_cc": 3996,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter"
+}

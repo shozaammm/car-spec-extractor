@@ -1,0 +1,14 @@
+{
+ "car": "BYD Seal",
+ "source": "https://www.autocarindia.com/cars/byd/seal",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 41.5,
+ "price_high_lakh": 53.65,
+ "power_hp": 530.0,
+ "torque_nm": 370.0,
+ "seats": 5,
+ "airbags": 9,
+ "boot_litres": 50,
+ "length_mm": 4800
+}

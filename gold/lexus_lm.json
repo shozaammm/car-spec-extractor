@@ -1,0 +1,18 @@
+{
+ "car": "Lexus LM",
+ "source": "https://www.autocarindia.com/cars/lexus/lm",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 219.69,
+ "price_high_lakh": 274.62,
+ "power_hp": 193.0,
+ "torque_nm": 242.0,
+ "engine_cc": 2487,
+ "seats": 7,
+ "airbags": 10,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "CVT",
+ "length_mm": 5125
+}

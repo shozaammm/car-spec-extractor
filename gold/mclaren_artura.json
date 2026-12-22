@@ -1,0 +1,17 @@
+{
+ "car": "McLaren Artura",
+ "source": "https://www.autocarindia.com/cars/mclaren/artura",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 510.0,
+ "price_high_lakh": 510.0,
+ "power_hp": 585.0,
+ "engine_cc": 2993,
+ "seats": 2,
+ "airbags": 5,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "DCT",
+ "boot_litres": 160
+}

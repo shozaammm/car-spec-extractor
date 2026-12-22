@@ -1,0 +1,18 @@
+{
+ "car": "Range Rover (L460)",
+ "source": "https://www.autocarindia.com/cars/land-rover/range-rover",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 240.0,
+ "price_high_lakh": 350.0,
+ "power_hp": 615.0,
+ "torque_nm": 750.0,
+ "engine_cc": 4395,
+ "seats": 5,
+ "airbags": 9,
+ "fuel": [
+  "Petrol",
+  "Diesel"
+ ],
+ "gearbox": "Torque Converter, Auto"
+}

@@ -1,0 +1,19 @@
+{
+ "car": "Volvo XC60",
+ "source": "https://www.autocarindia.com/cars/volvo/xc60",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 70.9,
+ "price_high_lakh": 70.9,
+ "power_hp": 250.0,
+ "torque_nm": 360.0,
+ "engine_cc": 1969,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "Torque Converter",
+ "boot_litres": 483,
+ "length_mm": 4708
+}

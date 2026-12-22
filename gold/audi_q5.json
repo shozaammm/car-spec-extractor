@@ -1,0 +1,17 @@
+{
+ "car": "Audi Q5",
+ "source": "https://www.autocarindia.com/cars/audi/q5",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 65.55,
+ "price_high_lakh": 70.73,
+ "power_hp": 249.0,
+ "torque_nm": 370.0,
+ "engine_cc": 1984,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "DCT"
+}

@@ -1,0 +1,18 @@
+{
+ "car": "Ferrari Purosangue",
+ "source": "https://www.autocarindia.com/cars/ferrari/purosangue",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 759.0,
+ "price_high_lakh": 759.0,
+ "power_hp": 725.0,
+ "torque_nm": 716.0,
+ "engine_cc": 6496,
+ "seats": 4,
+ "airbags": 10,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "DCT",
+ "length_mm": 4973
+}

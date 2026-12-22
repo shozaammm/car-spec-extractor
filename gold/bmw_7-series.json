@@ -1,0 +1,17 @@
+{
+ "car": "BMW 7 Series (G70)",
+ "source": "https://www.autocarindia.com/cars/bmw/7-series",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 195.0,
+ "price_high_lakh": 195.0,
+ "power_hp": 400.0,
+ "torque_nm": 540.0,
+ "engine_cc": 2998,
+ "seats": 5,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "AT",
+ "length_mm": 5395
+}

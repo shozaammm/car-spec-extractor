@@ -1,0 +1,20 @@
+{
+ "car": "BMW X3 (G45)",
+ "source": "https://www.autocarindia.com/cars/bmw/x3",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 69.9,
+ "price_high_lakh": 78.2,
+ "power_hp": 197.0,
+ "torque_nm": 400.0,
+ "engine_cc": 1998,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol",
+  "Diesel",
+  "Petrol-Mild Hybrid"
+ ],
+ "gearbox": "Torque Converter",
+ "length_mm": 4755
+}

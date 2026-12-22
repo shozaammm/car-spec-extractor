@@ -1,0 +1,18 @@
+{
+ "car": "Mercedes-Benz S-Class (W223)",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/s-class",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 220.0,
+ "price_high_lakh": 1290.0,
+ "power_hp": 612.0,
+ "torque_nm": 830.0,
+ "engine_cc": 5980,
+ "seats": 5,
+ "fuel": [
+  "Petrol-Electric Hybrid",
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter",
+ "length_mm": 5304
+}

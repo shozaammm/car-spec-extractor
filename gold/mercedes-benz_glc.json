@@ -1,0 +1,20 @@
+{
+ "car": "Mercedes-Benz GLC",
+ "source": "https://www.autocarindia.com/cars/mercedes-benz/glc",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 77.0,
+ "price_high_lakh": 78.0,
+ "power_hp": 197.0,
+ "torque_nm": 440.0,
+ "engine_cc": 1999,
+ "seats": 5,
+ "airbags": 7,
+ "fuel": [
+  "Diesel",
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter",
+ "boot_litres": 620,
+ "length_mm": 4716
+}

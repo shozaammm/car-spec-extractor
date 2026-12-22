@@ -1,0 +1,18 @@
+{
+ "car": "Jeep Grand Cherokee",
+ "source": "https://www.autocarindia.com/cars/jeep/grand-cherokee",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 63.0,
+ "price_high_lakh": 63.0,
+ "power_hp": 272.0,
+ "torque_nm": 400.0,
+ "engine_cc": 1995,
+ "seats": 5,
+ "airbags": 8,
+ "fuel": [
+  "Petrol"
+ ],
+ "gearbox": "Torque Converter",
+ "length_mm": 4914
+}

@@ -1,0 +1,18 @@
+{
+ "car": "Land Rover Discovery Sport",
+ "source": "https://www.autocarindia.com/cars/land-rover/discovery-sport",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 63.37,
+ "price_high_lakh": 63.37,
+ "power_hp": 201.0,
+ "torque_nm": 430.0,
+ "engine_cc": 1998,
+ "seats": 7,
+ "airbags": 7,
+ "fuel": [
+  "Diesel",
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "Torque Converter"
+}

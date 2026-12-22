@@ -1,0 +1,17 @@
+{
+ "car": "Lamborghini Temerario",
+ "source": "https://www.autocarindia.com/cars/lamborghini/temerario",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 600.0,
+ "price_high_lakh": 600.0,
+ "power_hp": 800.0,
+ "torque_nm": 730.0,
+ "engine_cc": 3995,
+ "seats": 2,
+ "airbags": 6,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "DCT"
+}

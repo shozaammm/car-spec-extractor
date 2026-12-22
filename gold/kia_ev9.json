@@ -1,0 +1,13 @@
+{
+ "car": "Kia EV9",
+ "source": "https://www.autocarindia.com/cars/kia/ev9",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 129.91,
+ "price_high_lakh": 129.91,
+ "power_hp": 384.23,
+ "torque_nm": 700.0,
+ "seats": 6,
+ "airbags": 10,
+ "boot_litres": 333
+}

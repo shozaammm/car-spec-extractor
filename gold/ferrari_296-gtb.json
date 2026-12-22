@@ -1,0 +1,18 @@
+{
+ "car": "Ferrari 296",
+ "source": "https://www.autocarindia.com/cars/ferrari/296-gtb",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 540.0,
+ "price_high_lakh": 540.0,
+ "power_hp": 663.0,
+ "torque_nm": 740.0,
+ "engine_cc": 2992,
+ "seats": 2,
+ "airbags": 4,
+ "fuel": [
+  "Petrol-Electric Hybrid"
+ ],
+ "gearbox": "DCT",
+ "boot_litres": 200
+}

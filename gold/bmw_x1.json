@@ -1,0 +1,19 @@
+{
+ "car": "BMW X1 (U11)",
+ "source": "https://www.autocarindia.com/cars/bmw/x1",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 50.9,
+ "power_hp": 150.0,
+ "torque_nm": 360.0,
+ "engine_cc": 1995,
+ "seats": 5,
+ "airbags": 6,
+ "fuel": [
+  "Diesel",
+  "Petrol"
+ ],
+ "gearbox": "DCT",
+ "boot_litres": 476,
+ "length_mm": 4500
+}

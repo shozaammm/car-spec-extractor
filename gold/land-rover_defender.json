@@ -1,0 +1,19 @@
+{
+ "car": "Land Rover Defender (L663)",
+ "source": "https://www.autocarindia.com/cars/land-rover/defender",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_low_lakh": 99.0,
+ "price_high_lakh": 261.9,
+ "power_hp": 635.0,
+ "torque_nm": 750.0,
+ "engine_cc": 5000,
+ "seats": 8,
+ "fuel": [
+  "Petrol",
+  "Diesel",
+  "Diesel-Mild Hybrid",
+  "Petrol-Mild Hybrid"
+ ],
+ "gearbox": "Torque Converter, AT"
+}

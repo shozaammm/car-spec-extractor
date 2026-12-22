@@ -1,0 +1,15 @@
+{
+ "car": "Land Rover Discovery",
+ "source": "https://www.autocarindia.com/cars/land-rover/discovery",
+ "read_on": "2026-12-21",
+ "checked_by_hand": false,
+ "price_high_lakh": 139.06,
+ "power_hp": 350.0,
+ "torque_nm": 700.0,
+ "engine_cc": 2997,
+ "seats": 7,
+ "fuel": [
+  "Diesel"
+ ],
+ "gearbox": "Torque Converter"
+}
